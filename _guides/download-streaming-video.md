@@ -7,6 +7,7 @@ description: "Save streaming videos from websites with Xtreme Download Manager: 
 lead: "Play a video, click the XDM icon, pick a quality. XDM downloads the stream and saves one ready-to-play file."
 applies: XDM 9 with the browser extension
 related:
+  - /guide/video-download-ways/
   - /guide/download-hls-dash-stream/
   - /help/video-not-detected/
   - /help/errors/video-merge-failed/
@@ -68,4 +69,5 @@ required.
 
 See [video not detected](/help/video-not-detected/). Common reasons: the extension can't access the
 site, the video is too short, the site uses DRM, or you're on YouTube. You can also load a stream address
-by hand. See [Download HLS and DASH streams](/guide/download-hls-dash-stream/).
+by hand. See [Download HLS and DASH streams](/guide/download-hls-dash-stream/), or paste the page link into
+XDM's Video download instead: see [two ways to download a video](/guide/video-download-ways/).
