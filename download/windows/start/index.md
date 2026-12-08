@@ -6,7 +6,7 @@ description: "Your Xtreme Download Manager download for Windows is starting. Ins
 robots: noindex
 ---
 
-## Install XDM while it downloads
+## Install XDM after it downloads
 
 <ol class="steps-list">
   <li><strong>Open the file</strong> when the download finishes: click it in your browser's download list, or
