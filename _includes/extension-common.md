@@ -12,7 +12,7 @@
 
 The extension needs access to the sites you download from, so it can see downloads and the cookies a site
 requires. Everything it reads goes to **one place only: the XDM app on your own computer**
-(`127.0.0.1`). It has no server, no analytics and no tracking, and it stays off YouTube completely.
+(`127.0.0.1`). It has no server, no analytics and no tracking.
 Read the [privacy policy](/privacy.html).
 
 ## Not working?

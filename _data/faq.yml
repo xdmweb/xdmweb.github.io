@@ -26,10 +26,7 @@
   a: Play the video, click the XDM icon in the browser toolbar and choose a quality. XDM downloads the stream and merges audio and video into one file. Step by step in [download videos](/guide/download-streaming-video/).
   cat: Video
 - q: Why isn't the video I'm watching detected?
-  a: Play the video for a few seconds, then reload if needed. Lower "Only detect videos larger than" for short clips, and check that the extension has site access. DRM-protected streams and YouTube aren't supported. See [video not detected](/help/video-not-detected/).
-  cat: Video
-- q: Can XDM download from YouTube?
-  a: No. XDM stays off YouTube by design, and the extension doesn't capture videos or links there.
+  a: Play the video for a few seconds, then reload if needed. Lower "Only detect videos larger than" for short clips, and check that the extension has site access. DRM-protected streams aren't supported. See [video not detected](/help/video-not-detected/).
   cat: Video
 - q: How do I get all qualities of a video?
   a: Change the quality in the website's video player. Each quality the player loads appears in the XDM list. Use "More formats" in the extension popup to see them all.

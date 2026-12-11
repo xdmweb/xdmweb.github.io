@@ -22,7 +22,7 @@ This website is operated by Team XDM. You can reach us at [xdm.dev@proton.me](ma
 - **Free for everyone.** No paid tiers, no trials, no feature locks.
 - **No adware.** The installer never bundles third-party software or browser toolbars.
 - **Privacy first.** The app and extension don't track you. Your downloads stay on your computer.
-- **Respect for creators.** XDM doesn't circumvent DRM and stays off YouTube.
+- **Respect for creators.** XDM doesn't circumvent DRM.
 
 ## Get involved
 
