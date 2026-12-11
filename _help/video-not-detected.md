@@ -3,7 +3,7 @@ title: "Download video option doesn't appear: video not detected"
 short_title: Video not detected
 order: 2
 kicker: Troubleshooting
-description: "The XDM extension doesn't show a video to download? Play the video, check site access, lower the minimum video size, pick the quality in the player, and know the limits (DRM, YouTube)."
+description: "The XDM extension doesn't show a video to download? Play the video, check site access, lower the minimum video size, pick the quality in the player, and know the limits (DRM, live streams)."
 lead: "The extension lists a video once the page's player starts loading it. If nothing shows up, try these steps."
 related:
   - /guide/download-streaming-video/
@@ -30,7 +30,6 @@ related:
 
 - **DRM-protected streams** on paid streaming services are encrypted with keys only the
   browser's protected module can use. XDM doesn't circumvent DRM.
-- **YouTube.** XDM stays off YouTube by design.
 - **Live streams** that never end can't be saved as a finished file.
 
 ## Advanced: load the stream yourself

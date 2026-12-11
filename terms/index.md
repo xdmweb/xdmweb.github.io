@@ -16,7 +16,6 @@ XDM is a general-purpose tool for downloading files and media you're entitled to
 only. **You're responsible for what you download.** Respect copyright and the terms of service of the websites you
 use. Download only content that you own, that is freely licensed, or that the rights holder allows you to save.
 
-- XDM does not support downloading from YouTube.
 - XDM does not support DRM-protected content and does not circumvent DRM or any other technical protection measure.
 - The XDM developers do not endorse, encourage or condone copyright infringement or any other unlawful use of the
   software, and are not responsible for how users use it.

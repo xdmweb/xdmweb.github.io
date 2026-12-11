@@ -6,7 +6,7 @@ description: "Your Xtreme Download Manager download for macOS is starting. Insta
 robots: noindex
 ---
 
-## Install XDM while it downloads
+## Install XDM after it downloads
 
 <ol class="steps-list">
   <li><strong>Open the DMG</strong> from your Downloads folder.</li>

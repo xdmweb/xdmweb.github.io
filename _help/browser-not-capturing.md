@@ -43,11 +43,6 @@ ZIP, EXE, ISO, MP4 and PDF. Add the extension of the file you're downloading (wi
 Check <span class="ui">Settings → Browser → Blocked sites</span>. If you once clicked *Don't capture from this web
 page*, the site may be listed there. Remove it to capture its downloads again.
 
-<div class="callout callout--note">
-<p class="callout-title">YouTube is excluded on purpose</p>
-<p>XDM doesn't capture downloads or videos on YouTube. The popup shows <em>XDM stays off YouTube</em> there.</p>
-</div>
-
 ## 6. Some downloads can't be captured
 
 - Files the page generates in your browser (via JavaScript, `blob:` links) only exist inside the browser.

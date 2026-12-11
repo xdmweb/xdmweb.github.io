@@ -75,7 +75,6 @@ If nothing happens, see [XDM doesn't capture downloads](/help/browser-not-captur
 | **XDM isn't running** | Start XDM. The popup's <span class="ui">Launch XDM</span> button opens it. |
 | **Site access is restricted** | The browser limits the extension to certain sites. Click <span class="ui">Allow on all sites</span> so it can see downloads everywhere. |
 | **Browser monitoring is turned off** | You switched monitoring off in the popup. Switch it back on. |
-| **XDM stays off YouTube** | XDM doesn't capture videos or links on YouTube. Downloads there are left to the browser. |
 
 ## Choose what gets captured
 

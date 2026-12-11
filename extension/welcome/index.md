@@ -56,7 +56,7 @@ If the popup says **XDM isn't running**, start the app. If it says **Site access
 ## Your privacy
 
 The extension sends download details only to the XDM app on your own computer (`127.0.0.1`). It has no server,
-no analytics and no tracking, and it stays off YouTube. See the [privacy policy](/privacy.html).
+no analytics and no tracking. See the [privacy policy](/privacy.html).
 
   </article>
 </div>

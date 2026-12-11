@@ -6,7 +6,7 @@ description: "Your Xtreme Download Manager download for Linux is starting. Insta
 robots: noindex
 ---
 
-## Install XDM while it downloads
+## Install XDM after it downloads
 
 Open a terminal in your Downloads folder (`cd ~/Downloads`) and run the command for your package:
 
