@@ -29,6 +29,8 @@ Open <span class="ui">Settings → Network</span>. Under <em>Proxy</em>, choose 
 Enter the proxy **Host** and **Port**, plus a **Username** and **Password** if the proxy needs a login. If
 the proxy asks for credentials during a download, XDM prompts for them.
 
+For security, the proxy password is kept in memory for the current session only and is not saved to disk, so you will need to re-enter it after restarting XDM.
+
 <div class="callout callout--tip">
 <p class="callout-title">Find your browser's proxy</p>
 <p>If the browser works but XDM can't connect, copy the proxy settings from your system's network settings
