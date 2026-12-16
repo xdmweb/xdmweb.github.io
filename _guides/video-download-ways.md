@@ -4,7 +4,7 @@ short_title: Two ways to download video
 order: 6.5
 kicker: Video
 description: "XDM downloads videos in two ways: from the browser while the video plays, or from the page link pasted into Video download. Learn which one to use."
-lead: "Catch the video while it plays in your browser, or paste the page link into XDM. Both save one ready-to-play file."
+lead: "Catch the video while it plays in your browser, or paste the page link into XDM. Both save one ready-to-play file, and when one finds nothing, the other often works."
 applies: XDM 9
 related:
   - /guide/download-streaming-video/
@@ -20,6 +20,13 @@ howto:
 <p class="callout-title">Download responsibly</p>
 <p>Only download videos you have the right to save: your own uploads, content with a download-friendly
 license, or videos the site's terms allow you to keep. XDM does not bypass DRM.</p>
+</div>
+
+<div class="callout callout--tip">
+<p class="callout-title">The extension didn't find the video? Use XDM's Video download</p>
+<p>The two ways work independently. If the browser extension shows nothing for a page, copy the page
+address and paste it into <span class="ui">+ → Video download</span> in XDM (<a href="#2-from-a-link">way 2</a>).
+It reads the page itself, so it often finds videos the extension can't see, and the other way round.</p>
 </div>
 
 ## 1. From the browser
@@ -61,4 +68,5 @@ A link to a playlist lists its videos, so you can download several at once.
 | Playlists | One video at a time | Whole playlist |
 | You only have a link, not a browser open | — | Yes |
 
-If one way finds nothing, try the other. Still stuck? See [video not detected](/help/video-not-detected/).
+**If one way finds nothing, try the other.** Most often that means: the extension shows no video, so paste the
+page link into <span class="ui">Video download</span>. Still stuck? See [video not detected](/help/video-not-detected/).

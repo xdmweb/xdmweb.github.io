@@ -3,13 +3,26 @@ title: "Download video option doesn't appear: video not detected"
 short_title: Video not detected
 order: 2
 kicker: Troubleshooting
-description: "The XDM extension doesn't show a video to download? Play the video, check site access, lower the minimum video size, pick the quality in the player, and know the limits (DRM, live streams)."
-lead: "The extension lists a video once the page's player starts loading it. If nothing shows up, try these steps."
+description: "The XDM extension doesn't show a video to download? Paste the page link into XDM's Video download, or play the video, check site access, lower the minimum video size, pick the quality in the player, and know the limits (DRM, live streams)."
+lead: "The extension lists a video once the page's player starts loading it. If nothing shows up, try XDM's own Video download with the page link, or the steps below."
 related:
+  - /guide/video-download-ways/
   - /guide/download-streaming-video/
   - /guide/download-hls-dash-stream/
   - /help/browser-not-capturing/
 ---
+
+<div class="callout callout--tip">
+<p class="callout-title">Try the other way first: Video download in XDM</p>
+<p>XDM has a second way to download videos that doesn't need the extension to detect anything:</p>
+<ol>
+  <li>Copy the page address from the browser's address bar.</li>
+  <li>In XDM, click <span class="ui">+</span> and choose <span class="ui">Video download</span>.</li>
+  <li>Paste the address, click <span class="ui">Get formats</span>, pick a quality and click <span class="ui">Download</span>.</li>
+</ol>
+<p>See <a href="/guide/video-download-ways/">two ways to download a video</a>. If you'd rather use the extension,
+work through the checklist below.</p>
+</div>
 
 ## Quick checklist
 
