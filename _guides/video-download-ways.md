@@ -7,6 +7,7 @@ description: "XDM downloads videos in two ways: from the browser while the video
 lead: "Catch the video while it plays in your browser, or paste the page link into XDM. Both save one ready-to-play file, and when one finds nothing, the other often works."
 applies: XDM 9
 related:
+  - /guide/video-playlists-and-subtitles/
   - /guide/download-streaming-video/
   - /guide/download-hls-dash-stream/
   - /help/video-not-detected/
@@ -56,7 +57,9 @@ No extension needed: give XDM the address of the page with the video.
 Video download uses [yt-dlp](https://github.com/yt-dlp/yt-dlp) to read the page. The first time, XDM offers to
 install yt-dlp (and deno, which yt-dlp needs) from their official GitHub releases into its own tools folder;
 you can also point it at copies you installed yourself. XDM checks them for updates when you open the dialog.
-A link to a playlist lists its videos, so you can download several at once.
+A link to a playlist lists its videos, so you can download several at once, and the
+<span class="ui">Subtitles</span> tab saves subtitles in the language you choose. See
+[playlists and subtitles](/guide/video-playlists-and-subtitles/).
 
 ## Which one should I use?
 
@@ -65,7 +68,8 @@ A link to a playlist lists its videos, so you can download several at once.
 | Needs | The browser extension | yt-dlp (XDM installs it) |
 | Pages you must be signed in to | Yes, uses your browser session | Usually not: no browser cookies are used |
 | Video is not detected in the browser | — | Try this |
-| Playlists | One video at a time | Whole playlist |
+| Playlists | One video at a time | [Whole playlist](/guide/video-playlists-and-subtitles/) |
+| Subtitles | Subtitle tracks the page loads | [Any language the video has](/guide/video-playlists-and-subtitles/#download-subtitles), uploaded or auto-generated |
 | You only have a link, not a browser open | — | Yes |
 
 **If one way finds nothing, try the other.** Most often that means: the extension shows no video, so paste the

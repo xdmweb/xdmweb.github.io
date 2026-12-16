@@ -8,6 +8,7 @@ lead: "Play a video, click the XDM icon, pick a quality. XDM downloads the strea
 applies: XDM 9 with the browser extension
 related:
   - /guide/video-download-ways/
+  - /guide/video-playlists-and-subtitles/
   - /guide/download-hls-dash-stream/
   - /help/video-not-detected/
   - /help/errors/video-merge-failed/
@@ -71,6 +72,10 @@ required.
 
 - When a site streams audio separately, XDM downloads both and merges them. You get one file with sound.
 - The output is a standard container (usually MP4) that plays in any media player.
+- **Subtitles:** when a stream comes with subtitle tracks, pick one in the <span class="ui">Subtitles</span> list
+  of XDM's download window; it is saved beside the video (as SRT if you keep
+  <span class="ui">Save as SRT</span> ticked). Subtitle files a page loads are listed next to its videos.
+  See [playlists and subtitles](/guide/video-playlists-and-subtitles/#subtitles-from-the-browser).
 
 ## Download a video from XDM's main window
 
@@ -86,7 +91,8 @@ with the video.
   <li><strong>Pick a quality</strong> and click <span class="ui">Download</span>.</li>
 </ol>
 
-A link to a playlist lists all its videos, so you can download several at once. XDM merges video and audio
+A link to a playlist lists all its videos, so you can download several at once (see
+[playlists and subtitles](/guide/video-playlists-and-subtitles/)). XDM merges video and audio
 into one file, the same as for videos caught in the browser. See
 [two ways to download a video](/guide/video-download-ways/) to choose between the two.
 
