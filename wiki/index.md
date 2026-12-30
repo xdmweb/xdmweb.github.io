@@ -19,7 +19,7 @@ error? The [help center](/help/) has a fix for each message.
 
 | Feature | What it does | How to |
 |---|---|---|
-| Install | Windows (x64 and ARM64), macOS (Apple Silicon and Intel) and Linux packages | [Windows](/guide/install-windows/) · [macOS](/guide/install-macos/) · [Linux](/guide/install-linux/) |
+| Install | Windows (x64 and ARM64), macOS (Apple Silicon and Intel) and Linux packages, and an Android app on Google Play | [Windows](/guide/install-windows/) · [macOS](/guide/install-macos/) · [Linux](/guide/install-linux/) · [Android](/guide/install-android/) |
 | Browser extension | Chrome, Firefox, Edge, Brave and other browsers hand their downloads and videos to XDM | [Install the extension](/guide/browser-extension/) |
 | Three ways to download | From the browser, by pasting a link, or from the clipboard | [Your first download](/guide/first-download/) |
 | Updates | XDM tells you when a new version is out; moving from XDM 8 | [Update and migrate](/guide/update-and-migrate/) |

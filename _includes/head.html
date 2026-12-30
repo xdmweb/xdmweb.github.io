@@ -42,6 +42,8 @@
     try {
       var t = localStorage.getItem("xdm-theme");
       if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+      /* The Android bar stays hidden for 30 days after being closed. */
+      if (Date.now() - Number(localStorage.getItem("xdm-android-bar")) < 30 * 864e5) document.documentElement.className += " no-android-bar";
     } catch (e) {}
   })();
 </script>

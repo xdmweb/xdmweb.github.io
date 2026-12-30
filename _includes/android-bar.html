@@ -1,0 +1,9 @@
+{%- comment -%} Announcement bar under the navigation, on every page. Closing it is remembered (see head.html, site.js). {%- endcomment -%}
+<aside class="android-bar" aria-label="XDM for Android">
+  <div class="container android-bar-inner">
+    <img src="/assets/img/logo/xdm-android-128.png" alt="" width="28" height="28">
+    <p><strong>XDM is now on Android.</strong> <span>Fast downloads, video saving and a private browser.</span></p>
+    {% include play-badge.html medium="bar" %}
+    <button class="android-close" type="button" data-android-close aria-label="Close the XDM for Android bar">×</button>
+  </div>
+</aside>

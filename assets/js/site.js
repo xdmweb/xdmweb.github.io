@@ -14,6 +14,15 @@
     });
   }
 
+  /* XDM for Android bar: closing it hides it for 30 days (head.html applies that before first paint). */
+  var barClose = document.querySelector("[data-android-close]");
+  if (barClose) {
+    barClose.addEventListener("click", function () {
+      root.classList.add("no-android-bar");
+      try { localStorage.setItem("xdm-android-bar", String(Date.now())); } catch (e) {}
+    });
+  }
+
   /* Mobile menu. */
   var navBtn = document.querySelector(".nav-toggle");
   if (navBtn) {
@@ -165,6 +174,14 @@
       var card = document.querySelector('[data-os-card="' + sys.os + '"]');
       if (card) card.classList.add("is-detected");
     }
+
+    // Android box: a recommendation on Android itself, pointless on iPhones and iPads.
+    var box = document.querySelector("[data-android-box]");
+    if (box && /Android/.test(navigator.userAgent)) {
+      box.classList.add("is-android");
+      box.querySelector("[data-android-box-label]").textContent = "Recommended for you";
+      document.querySelector('[data-os-card="android"]').classList.add("is-detected");
+    } else if (box && /iPhone|iPad|iPod/.test(navigator.userAgent)) box.hidden = true;
 
     // Home page download section: point the main button and the visitor's OS card at their platform.
     var primary = document.querySelector("[data-dl-primary]");
@@ -339,6 +356,7 @@
           window.location.href = file.url;
           document.querySelector("[data-dl-title]").textContent = "Your download has started";
           document.querySelector("[data-dl-fallback]").hidden = false;
+          document.querySelector("[data-android-start]").hidden = false;
           status.classList.add("is-done");
         }, 800);
       };

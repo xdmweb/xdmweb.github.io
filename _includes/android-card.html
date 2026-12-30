@@ -1,0 +1,13 @@
+{%- comment -%} XDM for Android card with a QR code. Use: {% raw %}{% include android-card.html medium="start" title="…" %}{% endraw %} {%- endcomment -%}
+<aside class="android-card" id="android">
+  <img class="android-card-icon" src="/assets/img/logo/xdm-android-128.png" alt="" width="72" height="72">
+  <div class="android-card-main">
+    <h2>{{ include.title | default: "XDM for Android" }}</h2>
+    <p>Fast, resumable downloads, video saving and a private browser with ad blocking. Free, with no ads and no account.</p>
+    {% include play-badge.html medium=include.medium %}
+  </div>
+  <figure class="android-card-qr">
+    <img src="/assets/img/android-qr.svg" alt="QR code for XDM on Google Play" width="132" height="132">
+    <figcaption>Scan with your phone</figcaption>
+  </figure>
+</aside>
