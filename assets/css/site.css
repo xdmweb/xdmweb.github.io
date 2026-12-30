@@ -830,6 +830,7 @@ code, kbd { font-family: var(--mono); font-size: .86em; }
   margin: calc(var(--badge-h) * -.244) 0 0 calc(var(--badge-h) * -.244);
 }
 .android-bar .play-badge { --badge-h: 36px; }
+.hero-actions .play-badge { --badge-h: 56px; } /* as tall as .btn-lg */
 
 .android-close {
   flex: none; display: grid; place-items: center; width: 36px; height: 36px; padding: 0; border: 0; border-radius: 10px;
