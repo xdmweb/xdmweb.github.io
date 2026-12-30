@@ -34,6 +34,8 @@ body_class: page-download-start
 </div>
 
 <div class="container">
+  {%- comment -%} Shown by site.js once the download has started (a page can't see when it finishes). {%- endcomment %}
+  <div data-android-start hidden>{% include android-card.html medium="start" title="Get XDM on your Android phone too" %}</div>
   <article class="prose prose--wide" id="article">
     {% include star-cta.html title="While it downloads: star XDM on GitHub" %}
     {{ content }}

@@ -2,7 +2,7 @@
   <div class="container footer-grid">
     <div class="footer-brand">
       <a class="brand" href="/">{% include logo.html %}<span class="brand-text"><strong>XDM</strong><span>Xtreme Download Manager</span></span></a>
-      <p>A free, open-source download manager and video downloader for Windows, macOS and Linux.</p>
+      <p>A free, open-source download manager and video downloader for Windows, macOS, Linux and Android.</p>
       <p class="footer-social">
         <a href="{{ site.github_url }}" rel="noopener">GitHub</a>
         <a href="https://twitter.com/XDM_subhra74" rel="noopener">X / Twitter</a>
@@ -17,6 +17,7 @@
         <li><a href="/guide/install-macos/">Install on macOS</a></li>
         <li><a href="/guide/install-linux/">Install on Linux</a></li>
         <li><a href="/extension/">Browser extension</a></li>
+        <li><a href="{% include play-url.html medium="footer" %}" rel="noopener">XDM for Android</a></li>
       </ul>
     </div>
     <div>
@@ -51,7 +52,7 @@
     </div>
   </div>
   <div class="container footer-bottom">
-    <p>&copy; {{ site.time | date: "%Y" }} Team XDM. XDM is free software licensed under the GPL.</p>
+    <p>&copy; {{ site.time | date: "%Y" }} Team XDM. XDM is free software licensed under the GPL. Google Play and the Google Play logo are trademarks of Google LLC.</p>
     <p>Download only content you have the right to save. XDM does not support DRM-protected content. <a href="/terms/">Terms &amp; disclaimer</a></p>
   </div>
 </footer>
